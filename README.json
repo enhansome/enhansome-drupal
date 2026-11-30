@@ -120,8 +120,8 @@
             "id": 3193843,
             "language": "PHP",
             "license": null,
-            "last_commit": "2026-11-18T18:56:02Z",
-            "open_issues": 483,
+            "last_commit": "2026-11-30T14:53:45Z",
+            "open_issues": 482,
             "owner": "drush-ops",
             "repo": "drush",
             "stars": 2375,
@@ -197,7 +197,7 @@
             "id": 85152549,
             "language": "PHP",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-29T17:34:21Z",
+            "last_commit": "2026-11-30T20:21:19Z",
             "open_issues": 0,
             "owner": "drupal",
             "repo": "core",
@@ -292,33 +292,28 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Best practices to integrate a Drupal 8.x+ backend with a JavaScript framework frontend",
+            "description": "Best practices to integrate a Drupal 10.x+ backend with a JavaScript framework frontend",
             "homepage": null,
             "id": 457879728,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-05-07T09:45:45Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-30T13:02:57Z",
+            "open_issues": 1,
             "owner": "eworx-org",
             "repo": "drupal-js",
             "stars": 32,
             "topics": [
               "awesome-list",
-              "backend",
               "best-practices",
               "decoupled",
               "decoupled-drupal",
               "drupal",
-              "drupal-8",
-              "drupal-9",
+              "drupal-10",
               "frameworks",
-              "hacktoberfest",
               "headless",
               "headless-cms",
               "javascript",
-              "json-api",
-              "nextjs",
-              "react"
+              "json-api"
             ]
           },
           "first_seen": "2026-08-28T20:59:26.418Z"
@@ -722,11 +717,11 @@
                 "id": 4793392,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-24T21:10:36Z",
+                "last_commit": "2026-11-30T12:31:57Z",
                 "open_issues": 14,
                 "owner": "sqlmapproject",
                 "repo": "sqlmap",
-                "stars": 39080,
+                "stars": 39094,
                 "topics": [
                   "api-security",
                   "appsec",
@@ -763,7 +758,7 @@
                 "open_issues": 0,
                 "owner": "sullo",
                 "repo": "nikto",
-                "stars": 10893,
+                "stars": 10895,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:26.418Z"
@@ -780,11 +775,11 @@
                 "id": 32572504,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T08:51:53Z",
+                "last_commit": "2026-11-30T06:31:51Z",
                 "open_issues": 0,
                 "owner": "commixproject",
                 "repo": "commix",
-                "stars": 5917,
+                "stars": 5920,
                 "topics": [
                   "bugbounty",
                   "command-injection",
@@ -816,7 +811,7 @@
                 "open_issues": 28,
                 "owner": "anouarbensaad",
                 "repo": "vulnx",
-                "stars": 2172,
+                "stars": 2173,
                 "topics": [
                   "auto-exploiter",
                   "bot",
@@ -858,7 +853,7 @@
                 "open_issues": 0,
                 "owner": "epsylon",
                 "repo": "xsser",
-                "stars": 1484,
+                "stars": 1485,
                 "topics": [
                   "exploiting",
                   "pentesting",
@@ -2013,7 +2008,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:19:09.781Z",
+    "last_updated": "2026-11-30T22:55:21.460Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome resources, tools, books, podcasts etc for Drupal CMS.",
