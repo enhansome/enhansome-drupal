@@ -197,7 +197,7 @@
             "id": 85152549,
             "language": "PHP",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-30T20:21:19Z",
+            "last_commit": "2026-12-01T18:32:35Z",
             "open_issues": 0,
             "owner": "drupal",
             "repo": "core",
@@ -721,7 +721,7 @@
                 "open_issues": 14,
                 "owner": "sqlmapproject",
                 "repo": "sqlmap",
-                "stars": 39094,
+                "stars": 39104,
                 "topics": [
                   "api-security",
                   "appsec",
@@ -758,7 +758,7 @@
                 "open_issues": 0,
                 "owner": "sullo",
                 "repo": "nikto",
-                "stars": 10895,
+                "stars": 10896,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:26.418Z"
@@ -775,7 +775,7 @@
                 "id": 32572504,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T06:31:51Z",
+                "last_commit": "2026-12-01T04:04:07Z",
                 "open_issues": 0,
                 "owner": "commixproject",
                 "repo": "commix",
@@ -1530,8 +1530,8 @@
                 "id": 250256146,
                 "language": "PHP",
                 "license": null,
-                "last_commit": "2026-11-17T13:29:03Z",
-                "open_issues": 64,
+                "last_commit": "2026-12-02T06:19:03Z",
+                "open_issues": 67,
                 "owner": "Gizra",
                 "repo": "drupal-starter",
                 "stars": 83,
@@ -1901,7 +1901,7 @@
         {
           "node_type": "item",
           "title": "mrsinguyen/awesome-drupal (2019)",
-          "description": "mrsinguyen/awesome-drupal",
+          "description": "tiensixyz/awesome-drupal",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -1912,7 +1912,7 @@
             "license": null,
             "last_commit": "2020-09-12T12:21:39Z",
             "open_issues": 0,
-            "owner": "mrsinguyen",
+            "owner": "tiensixyz",
             "repo": "awesome-drupal",
             "stars": 105,
             "topics": [
@@ -2008,7 +2008,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T22:55:21.460Z",
+    "last_updated": "2026-12-02T07:17:25.354Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome resources, tools, books, podcasts etc for Drupal CMS.",
